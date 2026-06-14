@@ -1,0 +1,7 @@
+# backups created by apply.ps1 / the tool
+*.bak_*
+settings.xml.backup_*
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
